@@ -1,0 +1,17 @@
+{
+  "spec": 1,
+  "name": "SF Pro",
+  "description": "Apple SF Pro Text",
+  "main": {
+    "ggsans-400-normal": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-Regular.otf",
+    "ggsans-400-normalitalic": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-RegularItalic.otf",
+    "ggsans-500-medium": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-Medium.otf",
+    "ggsans-500-mediumitalic": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-MediumItalic.otf",
+    "ggsans-600-semibold": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-Semibold.otf",
+    "ggsans-600-semibolditalic": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-SemiboldItalic.otf",
+    "ggsans-700-bold": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-Bold.otf",
+    "ggsans-700-bolditalic": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-BoldItalic.otf",
+    "ggsans-800-extrabold": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-Heavy.otf",
+    "ggsans-800-extrabolditalic": "https://raw.githubusercontent.com/sahibjotsaggu/San-Francisco-Pro-Fonts/master/SF-Pro-Text-HeavyItalic.otf"
+  }
+}
